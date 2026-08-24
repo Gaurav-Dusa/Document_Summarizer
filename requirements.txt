@@ -1,0 +1,6 @@
+streamlit
+pdfplumber
+pytesseract
+Pillow
+groq
+python-dotenv
